@@ -1,0 +1,14 @@
+{"ts": "2025-09-26T15:09:02Z", "role": "user", "text": "hello"}
+{"ts": "2025-09-26T15:09:02Z", "role": "bot", "text": "Hey! How can I help?"}
+{"ts": "2025-09-26T15:09:14Z", "role": "user", "text": "my name is windy"}
+{"ts": "2025-09-26T15:09:14Z", "role": "bot", "text": "Nice to meet you, windy! I’ll remember your name."}
+{"ts": "2025-09-26T15:09:27Z", "role": "user", "text": "what is nlp?"}
+{"ts": "2025-09-26T15:09:27Z", "role": "bot", "text": "NLP is a field of AI focused on enabling computers to understand and generate human language."}
+{"ts": "2025-09-26T15:09:35Z", "role": "user", "text": "book a table"}
+{"ts": "2025-09-26T15:09:35Z", "role": "bot", "text": "What date? (e.g., today, tomorrow, or 2025-09-30)"}
+{"ts": "2025-09-26T15:09:52Z", "role": "user", "text": "tomorrow at 7pm for 3"}
+{"ts": "2025-09-26T15:09:52Z", "role": "bot", "text": "Booked a table tomorrow at 7pm for 3 people. ✅"}
+{"ts": "2025-09-26T15:11:10Z", "role": "user", "text": "bye"}
+{"ts": "2025-09-26T15:11:10Z", "role": "bot", "text": "Bye! 👋"}
+{"ts": "2025-09-26T15:11:19Z", "role": "user", "text": "bye"}
+{"ts": "2025-09-26T15:11:19Z", "role": "bot", "text": "Bye! 👋"}

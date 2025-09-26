@@ -1,0 +1,19 @@
+{"ts": "2025-09-26T15:40:00Z", "role": "user", "text": "hi"}
+{"ts": "2025-09-26T15:40:00Z", "role": "bot", "text": "Hey! How can I help?"}
+{"ts": "2025-09-26T15:40:07Z", "role": "user", "text": "my name is windy."}
+{"ts": "2025-09-26T15:40:24Z", "role": "user", "text": "my name is windy"}
+{"ts": "2025-09-26T15:40:33Z", "role": "user", "text": "what is NLP?"}
+{"ts": "2025-09-26T15:40:33Z", "role": "bot", "text": "I don’t have an FAQ entry for that yet."}
+{"ts": "2025-09-26T15:40:42Z", "role": "user", "text": "what is voltage?"}
+{"ts": "2025-09-26T15:40:42Z", "role": "bot", "text": "I don’t have an FAQ entry for that yet."}
+{"ts": "2025-09-26T15:41:01Z", "role": "user", "text": "I want to buy my computer."}
+{"ts": "2025-09-26T15:41:01Z", "role": "bot", "text": "Hmm, I’m not sure I got that. Try: hi / what’s the time / my name is Alice / book a table / FAQ: What is NLP?"}
+{"ts": "2025-09-26T15:41:16Z", "role": "user", "text": "what's the time"}
+{"ts": "2025-09-26T15:41:16Z", "role": "bot", "text": "It’s 2025-09-26 22:41:16."}
+{"ts": "2025-09-26T15:41:29Z", "role": "user", "text": "my name is windy"}
+{"ts": "2025-09-26T15:42:10Z", "role": "user", "text": "what is a resistor"}
+{"ts": "2025-09-26T15:42:10Z", "role": "bot", "text": "I don’t have an FAQ entry for that yet."}
+{"ts": "2025-09-26T15:42:18Z", "role": "user", "text": "what is a resistor?"}
+{"ts": "2025-09-26T15:42:18Z", "role": "bot", "text": "I don’t have an FAQ entry for that yet."}
+{"ts": "2025-09-26T15:42:45Z", "role": "user", "text": "how do I measure voltage?"}
+{"ts": "2025-09-26T15:42:45Z", "role": "bot", "text": "I don’t have an FAQ entry for that yet."}

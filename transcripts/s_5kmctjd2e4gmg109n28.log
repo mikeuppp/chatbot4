@@ -1,0 +1,5 @@
+{"ts": "2025-09-26T15:37:28Z", "role": "user", "text": "hello"}
+{"ts": "2025-09-26T15:37:28Z", "role": "bot", "text": "Hey! How can I help?"}
+{"ts": "2025-09-26T15:37:38Z", "role": "user", "text": "what is voltage?"}
+{"ts": "2025-09-26T15:37:38Z", "role": "bot", "text": "I don’t have an FAQ entry for that yet."}
+{"ts": "2025-09-26T15:37:54Z", "role": "user", "text": "my name is windy."}

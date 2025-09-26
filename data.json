@@ -1,0 +1,84 @@
+{
+  "sessions": {
+    "demo": {
+      "memory": {
+        "user_name": "windy",
+        "facts": {},
+        "last_intent": "faq"
+      },
+      "dialog_state": {}
+    },
+    "s_yotw459kpwemg0z91c8": {
+      "memory": {
+        "user_name": "windy",
+        "facts": {},
+        "last_intent": "goodbye"
+      },
+      "dialog_state": {}
+    },
+    "s_miyxkt5yjgmg0zzet4": {
+      "memory": {
+        "user_name": null,
+        "facts": {},
+        "last_intent": "faq"
+      },
+      "dialog_state": {}
+    },
+    "s_5kmctjd2e4gmg109n28": {
+      "memory": {
+        "user_name": null,
+        "facts": {},
+        "last_intent": "handle_faq"
+      },
+      "dialog_state": {}
+    },
+    "s_08hv19z9qvm3mg10cwa8": {
+      "memory": {
+        "user_name": null,
+        "facts": {},
+        "last_intent": "handle_faq"
+      },
+      "dialog_state": {}
+    },
+    "s_4k3larreki6mg10ntpc": {
+      "memory": {
+        "user_name": null,
+        "facts": {},
+        "last_intent": "handle_faq"
+      },
+      "dialog_state": {}
+    },
+    "s_owmi57hz4wlmg10wyv3": {
+      "memory": {
+        "user_name": null,
+        "facts": {},
+        "last_intent": "handle_greet"
+      },
+      "dialog_state": {}
+    },
+    "s_8f8va8ssgi7mg10zg49": {
+      "memory": {
+        "user_name": null,
+        "facts": {},
+        "last_intent": "handle_greet"
+      },
+      "dialog_state": {}
+    },
+    "s_1f8spp243bsmg119una": {
+      "memory": {
+        "user_name": null,
+        "facts": {},
+        "last_intent": "handle_greet"
+      },
+      "dialog_state": {}
+    },
+    "s_cijwj2pglsrmg11e586": {
+      "memory": {
+        "user_name": "windy",
+        "facts": {},
+        "last_intent": "handle_faq"
+      },
+      "dialog_state": {}
+    }
+  }
+}

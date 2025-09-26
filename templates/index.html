@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple Chatbot UI</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>SimpleBot</h1>
+      <div class="session">
+        <label>Session ID</label>
+        <input id="sessionId" type="text" placeholder="auto-generated">
+        <button id="newSessionBtn">↻</button>
+      </div>
+    </header>
+    <main id="messages" class="messages"></main>
+    <form id="chatForm" class="input-bar">
+      <input id="messageInput" type="text" placeholder="Type a message..." required>
+      <button type="submit">Send</button>
+    </form>
+    <section class="side">
+      <h2>Memory</h2><pre id="memoryView">{}</pre>
+      <h2>Dialog State</h2><pre id="stateView">{}</pre>
+      <div class="tips">
+        <h3>Try</h3>
+        <ul>
+          <li>hello</li><li>my name is Alice</li><li>FAQ: what is NLP?</li>
+          <li>book a table</li><li>tomorrow at 7pm for 3</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
